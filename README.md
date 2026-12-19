@@ -2,6 +2,8 @@
 
 A Python-based console application developed to manage campus event registrations for Universiti Sultan Zainal Abidin (UniSZA) students.
 
+🔗 Live Demo: Try Campus Event Registration System
+
 ## Features
 
 - Display available campus events.
